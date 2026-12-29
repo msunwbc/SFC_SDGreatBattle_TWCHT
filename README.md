@@ -3,7 +3,8 @@ SFC SD ザ・グレイトバトル 新たなる挑戦 SD英雄之挑戰 中文�
 SD The Great Battle - Aratanaru Chousen (Japan)<br />
 本檔不含遊戲 ROM,原版請自行準備。<br />
 
-故事劇情訊息中文化，選項中增加了原本沒有的角色圖鑑。<br />
+故事劇情訊息全部中文化，<br />
+並在設定選項中增加了原本沒有的角色圖鑑。<br />
 
 <img width="1267" height="1090" alt="螢幕擷取畫面 2026-12-29 145959" src="https://github.com/user-attachments/assets/c1f79050-10e5-427a-bf27-4251af3ba190" /><br />
 <img width="1260" height="1097" alt="螢幕擷取畫面 2026-12-29 150029" src="https://github.com/user-attachments/assets/7940910d-42b4-481b-a766-3867cd1a4321" /><br />
