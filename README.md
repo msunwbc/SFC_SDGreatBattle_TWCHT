@@ -5,6 +5,9 @@ SD The Great Battle - Aratanaru Chousen (Japan)<br />
 
 故事劇情訊息全部中文化，<br />
 並在設定選項中增加了原本沒有的角色圖鑑。<br />
+遊戲難度很高，<br />
+所以這次也做了無敵版，<br />
+可在設定選項中開關。<br />
 
 <img width="500" height="480" alt="螢幕擷取畫面 2026-12-29 145959" src="https://github.com/user-attachments/assets/c1f79050-10e5-427a-bf27-4251af3ba190" /><br />
 <img width="500" height="480" alt="螢幕擷取畫面 2026-12-29 150029" src="https://github.com/user-attachments/assets/7940910d-42b4-481b-a766-3867cd1a4321" /><br />
