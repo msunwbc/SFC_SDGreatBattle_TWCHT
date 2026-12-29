@@ -15,3 +15,4 @@ SD The Great Battle - Aratanaru Chousen (Japan)<br />
 <img width="1262" height="1096" alt="螢幕擷取畫面 2026-12-29 150211" src="https://github.com/user-attachments/assets/daa314f1-5430-4c26-8924-3a45c52ba53e" /><br />
 <img width="1282" height="1106" alt="螢幕擷取畫面 2026-12-29 150244" src="https://github.com/user-attachments/assets/d26ab3ca-bf91-49de-a343-4b23bce6c7c9" /><br />
 <img width="1267" height="1095" alt="螢幕擷取畫面 2026-12-29 150307" src="https://github.com/user-attachments/assets/51b60187-4131-4267-822e-628d63f46218" /><br />
+<img width="1236" height="1106" alt="螢幕擷取畫面 2026-12-29 153356" src="https://github.com/user-attachments/assets/569802a0-9e68-453a-b070-163ad2838c5c" />><br />
