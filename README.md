@@ -9,6 +9,10 @@ SD The Great Battle - Aratanaru Chousen (Japan)<br />
 所以這次也做了無敵版，<br />
 可在設定選項中開關。<br />
 
+2026/12/31<br />
+更新角色圖鑑版面<br />
+
+<img width="500" height="480" alt="螢幕擷取畫面 2026-12-31 223600" src="https://github.com/user-attachments/assets/8fc8f72a-ce52-45dd-b0cc-1450a664dbbc" /><br />
 <img width="500" height="480" alt="螢幕擷取畫面 2026-12-29 145959" src="https://github.com/user-attachments/assets/c1f79050-10e5-427a-bf27-4251af3ba190" /><br />
 <img width="500" height="480" alt="螢幕擷取畫面 2026-12-29 150029" src="https://github.com/user-attachments/assets/7940910d-42b4-481b-a766-3867cd1a4321" /><br />
 <img width="500" height="480" alt="螢幕擷取畫面 2026-12-29 150043" src="https://github.com/user-attachments/assets/58f8ec98-8455-44fc-bcbb-335449e01564" /><br />
